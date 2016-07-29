@@ -1,0 +1,1 @@
+Some guidelines to consider before sending a PR.
